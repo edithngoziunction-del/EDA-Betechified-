@@ -1,4 +1,4 @@
-## # Housing Dataset – Exploratory Data Analysis (EDA)
+##  Housing Dataset – Exploratory Data Analysis (EDA)
 
 ## Project Overview
 This project focuses on Exploratory Data Analysis (EDA) of a housing dataset using Python. The analysis examines housing characteristics, environmental conditions, accessibility, socioeconomic factors and their relationships with median home values.
@@ -48,6 +48,4 @@ The project covers the following EDA activities:
 ## Conclusion
 The analysis provides insights into the structure, quality and relationships within the housing dataset. It highlights how selected housing and neighbourhood characteristics are associated with median home values.
 
----
 
-**Note:** Some numerical values in the dataset appear to be transformed. Interpretations are therefore based on the values provided in the dataset rather than assuming they represent the original housing units.
